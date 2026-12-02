@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_BASE = "http://localhost:8080/api/transcriptions";
+const API_BASE = "https://speech-to-text-backend-byqv.onrender.com/api/transcriptions";
 
 export default function App() {
   const [history, setHistory] = useState([]);
